@@ -1,0 +1,52 @@
+{
+  "teden": "2026-W51",
+  "objavljeno": "2026-12-10",
+  "opis": "Claudovi izobrazevalni predlogi za Nika (7 let). Mirno razlozeno, brez dramatike. Vsak teden nov seznam.",
+  "videi": [
+    {
+      "url": "https://www.youtube.com/watch?v=sxG-z4i4ZQc",
+      "naslov": "Static magic - At home science - ExpeRimental #5",
+      "kanal": "The Royal Institution",
+      "jezik": "en",
+      "dolzina": "4:52",
+      "kategorija": "poskus doma",
+      "zakaj": "Mama in sin z balonom premikata stvari brez dotika. Mirno, idealno za ponovitev doma."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=o-LkQrvdzjA",
+      "naslov": "Science Max | MAGNETS - PART 1",
+      "kanal": "Science Max - Scholastic",
+      "jezik": "en",
+      "dolzina": "10:37",
+      "kategorija": "magneti",
+      "zakaj": "Privlak in odboj polov, nato poskus lebdenja z magneti. Zivahno, a dobro razlozeno."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0K8mXNQbc78",
+      "naslov": "Science Max | MAGNETS - PART 2",
+      "kanal": "Science Max - Scholastic",
+      "jezik": "en",
+      "dolzina": "12:07",
+      "kategorija": "magneti",
+      "zakaj": "Nadaljevanje: velik poskus lebdenja in magnetne skulpture."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xrt51Raj0II",
+      "naslov": "POSKUSI.1: Luborjeva leca (nevidnost)",
+      "kanal": "Poskusi ob polni Luni",
+      "jezik": "sl",
+      "dolzina": "8:10",
+      "kategorija": "fizika",
+      "zakaj": "Slovenski fizikalni poskus s svetlobo, kako predmet 'izgine'."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=f33Tz6dVYHs",
+      "naslov": "All about Trains for Kids in Chinese",
+      "kanal": "Mama Laoshi",
+      "jezik": "zh",
+      "dolzina": "16:38",
+      "kategorija": "kitajscina",
+      "zakaj": "Pocasna kitajscina o vlakih, z angleskimi podnapisi. Lahko gledata po delih."
+    }
+  ]
+}
