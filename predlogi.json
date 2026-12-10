@@ -1,52 +1,97 @@
 {
   "teden": "2026-W51",
   "objavljeno": "2026-12-10",
-  "opis": "Claudovi izobrazevalni predlogi za Nika (7 let). Mirno razlozeno, brez dramatike. Vsak teden nov seznam.",
+  "opis": "Claudovi izobrazevalni predlogi za Nika (7 let). Mirno razlozeno, brez dramatike. Vsi videi so preverjeno javni in se dajo vdelati. Vsak teden nov seznam.",
   "videi": [
     {
-      "url": "https://www.youtube.com/watch?v=sxG-z4i4ZQc",
-      "naslov": "Static magic - At home science - ExpeRimental #5",
+      "url": "https://www.youtube.com/watch?v=0Gyywf3P4FQ",
+      "naslov": "Cevkov poskus: Kako nastane oblak?",
+      "kanal": "Cevkovo mesto",
+      "jezik": "sl",
+      "dolzina": "",
+      "kategorija": "poskus doma",
+      "zakaj": "Slovenski poskus z vodo, ki preprosto pokaže, kako nastane oblak – lahko ga ponovita doma."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-B6GTo0Zw24",
+      "naslov": "Infodrom: Hiška eksperimentov",
+      "kanal": "TVInfodrom",
+      "jezik": "sl",
+      "dolzina": "",
+      "kategorija": "znanost",
+      "zakaj": "RTV-jev otroški Infodrom obišče Hišo eksperimentov – odlična napoved za skupni izlet."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KA_LYzuxrUo",
+      "naslov": "Infodrom: Raziskovanje vesolja",
+      "kanal": "TVInfodrom",
+      "jezik": "sl",
+      "dolzina": "",
+      "kategorija": "vesolje",
+      "zakaj": "Mirna otroška oddaja RTV v slovenščini o tem, kako ljudje raziskujemo vesolje."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PL04Y_QdPZY",
+      "naslov": "Homemade lava lamp - At home science - ExpeRimental #2",
       "kanal": "The Royal Institution",
       "jezik": "en",
-      "dolzina": "4:52",
+      "dolzina": "",
       "kategorija": "poskus doma",
-      "zakaj": "Mama in sin z balonom premikata stvari brez dotika. Mirno, idealno za ponovitev doma."
+      "zakaj": "Domača lava svetilka iz olja, vode in tablete – varno za ponovitev in lepo pokaže, zakaj olje plava."
     },
     {
-      "url": "https://www.youtube.com/watch?v=o-LkQrvdzjA",
-      "naslov": "Science Max | MAGNETS - PART 1",
+      "url": "https://www.youtube.com/watch?v=W4-lXJBv81c",
+      "naslov": "Do Try This at Home episode 14: Snowball slingshot",
+      "kanal": "Institute of Physics",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "poskus",
+      "zakaj": "Zimski poskus za zunaj: kako elastika shrani energijo in izstreli kepo."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vaPfo2hwDSI",
+      "naslov": "Science Max | FULL EPISODE | Electromagnet | Season 2",
       "kanal": "Science Max - Scholastic",
       "jezik": "en",
-      "dolzina": "10:37",
-      "kategorija": "magneti",
-      "zakaj": "Privlak in odboj polov, nato poskus lebdenja z magneti. Zivahno, a dobro razlozeno."
+      "dolzina": "",
+      "kategorija": "elektromagnet",
+      "zakaj": "Kako elektrika naredi magnet – živahno, a zelo dobro razloženo; daljša epizoda, glejta po delih."
     },
     {
-      "url": "https://www.youtube.com/watch?v=0K8mXNQbc78",
-      "naslov": "Science Max | MAGNETS - PART 2",
-      "kanal": "Science Max - Scholastic",
+      "url": "https://www.youtube.com/watch?v=HOFp8bHTN30",
+      "naslov": "The Power of Circuits! | Technology for Kids | SciShow Kids",
+      "kanal": "SciShow Kids",
       "jezik": "en",
-      "dolzina": "12:07",
-      "kategorija": "magneti",
-      "zakaj": "Nadaljevanje: velik poskus lebdenja in magnetne skulpture."
+      "dolzina": "",
+      "kategorija": "elektrika",
+      "zakaj": "Mirna in jasna razlaga, kako teče elektrika v krogu in zakaj se lučka prižge."
     },
     {
-      "url": "https://www.youtube.com/watch?v=xrt51Raj0II",
-      "naslov": "POSKUSI.1: Luborjeva leca (nevidnost)",
-      "kanal": "Poskusi ob polni Luni",
-      "jezik": "sl",
-      "dolzina": "8:10",
-      "kategorija": "fizika",
-      "zakaj": "Slovenski fizikalni poskus s svetlobo, kako predmet 'izgine'."
+      "url": "https://www.youtube.com/watch?v=IdIP3BGx11M",
+      "naslov": "ABC | Alphablocks Full Episode - S2 E25 | Learn to Read | @officialalphablocks",
+      "kanal": "Alphablocks",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "anglescina",
+      "zakaj": "BBC-jeva igriva fonetika: črke oživijo in sestavljajo prve angleške besede."
     },
     {
-      "url": "https://www.youtube.com/watch?v=f33Tz6dVYHs",
-      "naslov": "All about Trains for Kids in Chinese",
-      "kanal": "Mama Laoshi",
+      "url": "https://www.youtube.com/watch?v=HhDYpjld-b4",
+      "naslov": "Easy Chinese Songs & Conversations 1 | Learn Chinese for Beginners | Mandarin | Kids | Little Fox",
+      "kanal": "Little Fox Chinese - Stories & Songs for Learners",
       "jezik": "zh",
-      "dolzina": "16:38",
+      "dolzina": "",
       "kategorija": "kitajscina",
-      "zakaj": "Pocasna kitajscina o vlakih, z angleskimi podnapisi. Lahko gledata po delih."
+      "zakaj": "Preproste kitajske pesmice in kratki pogovori za začetnike, počasi in s ponavljanjem."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NQXYCJSgBoU",
+      "naslov": "All about Lunar New Year 🧧 for kids in Chinese 過年的故事與傳統 | 文化與傳統",
+      "kanal": "Mama Laoshi 媽媽老師",
+      "jezik": "zh",
+      "dolzina": "",
+      "kategorija": "kitajscina",
+      "zakaj": "Najbolj umirjena kitajščina: Mama Laoshi razloži kitajsko novo leto in njegove običaje."
     }
   ]
 }
