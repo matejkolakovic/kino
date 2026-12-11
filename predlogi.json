@@ -1,6 +1,6 @@
 {
   "teden": "2026-W51",
-  "objavljeno": "2026-12-10",
+  "objavljeno": "2026-12-11",
   "opis": "Claudovi izobrazevalni predlogi za Nika (7 let). Mirno razlozeno, brez dramatike. Vsi videi so preverjeno javni in se dajo vdelati. Vsak teden nov seznam.",
   "videi": [
     {
@@ -173,6 +173,60 @@
       "dolzina": "",
       "kategorija": "anglescina",
       "zakaj": "Preprosta angleška zgodbica za prve korake pri branju in poslušanju."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Vpf-bTI9KuQ",
+      "naslov": "Infodrom: Kako znanost deluje v vsakdanjem življenju?",
+      "kanal": "TVInfodrom",
+      "jezik": "sl",
+      "dolzina": "",
+      "kategorija": "znanost v vsakdanu",
+      "zakaj": "Infodrom mirno pokaže, kje vse nas znanost obdaja v vsakdanjem življenju."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9umSAnbbM7Q",
+      "naslov": "Book | Alphablocks Full Episode - S3 E18 | Learn to Read | @officialalphablocks​",
+      "kanal": "Alphablocks",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "anglescina",
+      "zakaj": "Alphablocks preko pravljice o Rdeči kapici učijo brati angleške besede."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7lWVIXp1f-c",
+      "naslov": "Teaching Kids All about Emotions in Chinese 【情绪大集合】教孩子認識情緒 | Social Emotional Chinese 親子生活共學中文",
+      "kanal": "Mama Laoshi 媽媽老師 ",
+      "jezik": "zh",
+      "dolzina": "",
+      "kategorija": "kitajscina",
+      "zakaj": "Mama Laoshi umirjeno nauči čustva v kitajščini – jezik in empatija hkrati."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5KMnZfAvlbQ",
+      "naslov": "Amazing Body Illusions! At home science - ExpeRimental #24",
+      "kanal": "The Royal Institution",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "poskus doma",
+      "zakaj": "Osem varnih iluzij s telesom za doma – pokaže, kako telo ve, kje so njegovi deli."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QCW0VQtQa-8",
+      "naslov": "Why Things Float! | SciShow Kids",
+      "kanal": "SciShow Kids",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "poskus",
+      "zakaj": "SciShow Kids razloži, zakaj nekatere stvari plavajo – v vodi in v vesolju."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=O3Y5Ww1IUGU",
+      "naslov": "What Color are Stars? | The Science of Colors! | SciShow Kids",
+      "kanal": "SciShow Kids",
+      "jezik": "en",
+      "dolzina": "",
+      "kategorija": "svetloba",
+      "zakaj": "Zakaj so zvezde različnih barv in kaj nam barva pove o njihovi temperaturi."
     }
   ]
 }
